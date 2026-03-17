@@ -405,11 +405,12 @@ while ($row=mysqli_fetch_array($ret)) {
             </div>
 
         </div>
-        <script src="https://cdn.botpress.cloud/webchat/v1/inject.js"></script>
-<script src="https://mediafiles.botpress.cloud/8dab9aea-3fd1-404d-a7f4-eaa36cc7114f/webchat/config.js" defer></script>
+        <!-- <script src="https://cdn.botpress.cloud/webchat/v1/inject.js"></script>
+<script src="https://mediafiles.botpress.cloud/8dab9aea-3fd1-404d-a7f4-eaa36cc7114f/webchat/config.js" defer></script> -->
     </body>
 
 <script src="assets/js/jquery-3.2.1.min.js"></script>
+<script src="assets/js/chatbot.js"></script>
 <script src="assets/js/popper.min.js"></script>
 <script src="assets/js/bootstrap.min.js"></script>
 <script src="assets/plugins/scroll-nav/js/jquery.easing.min.js"></script>
